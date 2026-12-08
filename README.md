@@ -10,8 +10,6 @@ I design, build and deploy practical digital products. I work across frontend, b
 ### Featured projects
 
 - **iziVoice** — voice synthesis, audio generation and AI music creation · [Live site](https://izivoice.app/)
-- **Buy Me Data** — support platform for content creators · [Live site](https://buymedata.tools-cl.com/)
-- **KappGen** — long-form video content creation for YouTube · [Live site](https://kappgen.com)
 - **WarapPay** — platform for selling digital and physical products · [Live site](https://warappay.com)
 
 The projects above are presented as experience references. Their source code is not public.
